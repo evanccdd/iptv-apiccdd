@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-25 01:14:37,http://121.57.88.206:898/hls/3/index.m3u8
+2026-12-25 10:21:37,http://121.57.88.206:898/hls/3/index.m3u8
 
 📺央视频道,#genre#
 CCTV-3,http://121.57.88.206:898/hls/3/index.m3u8
@@ -56,7 +56,6 @@ CCTV-17,https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bc
 ☘️黑龙江频道,#genre#
 
 🎬电影频道,#genre#
-CHC家庭影院,http://107.150.60.122/live/chcjt.m3u8
 
 🎥咪咕直播,#genre#
 
