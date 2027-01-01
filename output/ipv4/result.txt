@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2027-01-01 01:48:01,https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+2027-01-01 10:35:22,https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 
 📺央视频道,#genre#
 CCTV-17,https://live.264788.xyz/channel/cctv17?streamid=f9c36f1e95b5b35eac89cc89583e7c0a&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
@@ -41,6 +41,8 @@ CCTV-17,https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bc
 
 ☘️海南频道,#genre#
 
+☘️河北频道,#genre#
+
 ☘️新疆频道,#genre#
 
 ☘️安徽频道,#genre#
@@ -52,7 +54,6 @@ CCTV-17,https://live.264788.xyz/channel/cctv17?streamid=348c8c0c04a6d2b900e5a3bc
 ☘️黑龙江频道,#genre#
 
 🎬电影频道,#genre#
-CHC家庭影院,http://107.150.60.122/live/chcjt.m3u8
 
 🎥咪咕直播,#genre#
 
